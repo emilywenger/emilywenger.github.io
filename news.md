@@ -4,45 +4,43 @@ title: News
 slug: /news
 
 updates:
+- date: 2026-11-15
+  content: Steven presented our work on <a href="https://arxiv.org/abs/2605.13706" target="_blank">canary tokens for tracking AI scrapers</a> at AMC CCS.
+
+- date: 2026-10-01
+  content: Nirav presented our work on <a href="https://arxiv.org/abs/2609.06769" target="_blank">legal reasonableness in AI chatbots</a> at AIES.
+
+- date: 2026-08-15
+  content: Shay presented a poster on our AI + cryptanalysis work at USENIX Security.
+
+- date: 2026-07-05
+  content: Hung presented our work on <a href="https://icml.cc/virtual/2026/poster/66204" target="_blank">causes of representational similarity in AI models</a> at ICML.
+
 - date: 2026-04-24
-  content: Hung is presenting our work on <a href="https://arxiv.org/abs/2505.21677", target="_blank">LLM interactions</a> at ICLR!
+  content: Hung presented our work on <a href="https://arxiv.org/abs/2505.21677", target="_blank">LLM interactions</a> at ICLR.
 
 - date: 2025-10-20
-  content: Taein and Steven are presenting our work on data scraping at <a href="https://conferences.sigcomm.org/imc/2025/" target="_blank">ACM IMC</a>. Go team!
+  content: Taein and Steven are presenting our work on data scraping at <a href="https://conferences.sigcomm.org/imc/2025/" target="_blank">ACM IMC</a>.
 - date: 2024-08-1
   content: Starting as an Assistant Professor at Duke University!
 
-- date: 2023-11-28
-  content: Honored to be part of the <a href="https://www.forbes.com/30-under-30/2024/consumer-technology" target="_blank">Forbes 30 under 30 class of 2024</a>.
-  
-- date: 2023-05-08
-  content: Starting as a Research Scientist at Meta AI!
 
-- date: 2023-04-20
-  content: Successfully defended my PhD!!
-  
-- date: 2023-03-27
-  content: Excited to serve on the PC for <a href="https://sp2024.ieee-security.org/" target="_blank">IEEE Security and Privacy 2024.</a>
-  
-- date: 2022-09-22
-  content: Thrilled to be selected as a 2023 <a href="https://www.siebelscholars.com/scholar-profile/3715/" target="_blank">Siebel Scholar!</a>
-
-- date: 2022-09-16
-  content: Paper on <a href="https://uchicago-sandlab.github.io/naturalbackdoors/" target="_blank" class="blog-post-title">finding naturally occuring backdoor datasets</a> accepted to NeurIPS 2022!
-
-- date: 2022-09-14
-  content: Paper on <a href="https://arxiv.org/abs/2207.04785" target="_blank" class="blog-post-title">attacking lattice cryptography with transformers</a> accepted to NeurIPS 2022!
-
-- date: 2022-09-01
-  content: Selected as a member of the <a href="https://risingstars.utexas.edu/" target="_blank" class="blog-post-title">EECS Rising Stars 2022</a> cohort.
-
-- date: 2022-08-15
-  content: Paper on <a href="https://arxiv.org/pdf/2205.10686.pdf" target="_blank">post-breach model recovery</a> accepted to CCS 2022!
-  
-- date: 2022-06-06
-  content: Honored to receive a University of Chicago Harper Dissertation fellowship.
-  
 pressitems:
+- date: 2026-10-21
+  venue: Defense One
+  title: Add 'post-AI' encryption to your to-do list
+  link: https://www.defenseone.com/technology/2026/10/add-post-ai-encryption-your-do-list/416722/
+
+- date: 2026-10-03
+  venue: Psychology Today
+  title: AI is Making Everyone's Ideas the Same
+  link: https://www.psychologytoday.com/us/blog/the-psychology-of-creativity/202610/ai-is-making-everyones-ideas-the-same 
+
+- date: 2026-08-05
+  venue: Forbes
+  title: Why AI Still Can't Make Creative Leaps like Einstein
+  link: https://www.forbes.com/sites/joemckendrick/2026/08/05/why-ai-cant-make-creative-leaps/?streamIndex=0
+
 - date: 2024-07-26
   venue: Nature
   title: AI produces gibberish when trained on too much AI-generated data

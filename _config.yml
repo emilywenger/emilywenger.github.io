@@ -16,6 +16,7 @@ header:
     - name: Publications
     - name: Teaching
     - name: News
+    # - name: Writing
     - name: CV
       slug: /assets/CV.pdf
 
